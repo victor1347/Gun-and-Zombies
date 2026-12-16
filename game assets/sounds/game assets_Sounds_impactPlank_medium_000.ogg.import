@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://mdvnkn2tjvq4"
+path="res://.godot/imported/game assets_Sounds_impactPlank_medium_000.ogg-5cdb9760d1c451c13ae983428ddffdc3.oggvorbisstr"
+
+[deps]
+
+source_file="res://game assets/sounds/game assets_Sounds_impactPlank_medium_000.ogg"
+dest_files=["res://.godot/imported/game assets_Sounds_impactPlank_medium_000.ogg-5cdb9760d1c451c13ae983428ddffdc3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

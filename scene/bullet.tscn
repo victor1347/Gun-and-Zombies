@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bwsxfedpa8ls8"]
+
+[ext_resource type="Texture2D" uid="uid://rwcd6mujkddp" path="res://game assets/Fire_Bullet_Pixel_16x16.png" id="1_qwydi"]
+[ext_resource type="Texture2D" uid="uid://nqptu136ia27" path="res://game assets/glow.png" id="2_xw300"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g7b7a"]
+radius = 26.476404
+
+[node name="bullet" type="RigidBody2D" unique_id=1824936997 groups=["bullets"]]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=315402664]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(-0.5, -3.5)
+scale = Vector2(3.0625, 2.4375)
+texture = ExtResource("1_qwydi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1039340336]
+position = Vector2(-1, 0)
+shape = SubResource("CircleShape2D_g7b7a")
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=559297014]
+modulate = Color(1.0016694, 0.4470723, 0, 1)
+texture = ExtResource("2_xw300")

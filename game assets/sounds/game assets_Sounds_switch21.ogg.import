@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dey6qt56tc0qg"
+path="res://.godot/imported/game assets_Sounds_switch21.ogg-ea91ceeaece4fd40d5de8c443839296c.oggvorbisstr"
+
+[deps]
+
+source_file="res://game assets/sounds/game assets_Sounds_switch21.ogg"
+dest_files=["res://.godot/imported/game assets_Sounds_switch21.ogg-ea91ceeaece4fd40d5de8c443839296c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

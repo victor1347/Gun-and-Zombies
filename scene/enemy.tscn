@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bqdmd58k4g5pk"]
+
+[ext_resource type="Texture2D" uid="uid://ym57wqid6txv" path="res://game assets/enamy/big_zombie_idle_anim_f3.png" id="1_b7koy"]
+[ext_resource type="Script" uid="uid://d3oevuh7hb0mf" path="res://script/enemy.gd" id="1_yvcfn"]
+[ext_resource type="Texture2D" uid="uid://dvkdj2rwtcv0f" path="res://game assets/enamy/big_zombie_idle_anim_f2.png" id="2_yvcfn"]
+[ext_resource type="Texture2D" uid="uid://bmgu215ssfwdo" path="res://game assets/enamy/big_zombie_idle_anim_f1.png" id="3_ulb22"]
+[ext_resource type="Texture2D" uid="uid://cxnjpspwkn556" path="res://game assets/enamy/big_zombie_idle_anim_f0.png" id="4_1e552"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g7b7a"]
+height = 23.666672
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g7b7a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b7koy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_yvcfn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ulb22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1e552")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gyc6d"]
+radius = 8.666664
+
+[node name="enemy" type="CharacterBody2D" unique_id=818720836 groups=["Enemy"]]
+position = Vector2(559, 267)
+scale = Vector2(6, 6)
+script = ExtResource("1_yvcfn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=468896247]
+position = Vector2(-0.500005, 8.333334)
+shape = SubResource("CapsuleShape2D_g7b7a")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1262608086]
+sprite_frames = SubResource("SpriteFrames_g7b7a")
+animation = &"run"
+autoplay = "run"
+frame_progress = 0.7893776
+flip_h = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=695501516]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=819981143]
+position = Vector2(-0.83333313, 8.166667)
+shape = SubResource("CapsuleShape2D_gyc6d")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bcf3d1t8q6x22"
+path="res://.godot/imported/game assets_Sounds_juicy.ogg-2ebe50a0bd5a6de3d7341be3ffad98f1.oggvorbisstr"
+
+[deps]
+
+source_file="res://game assets/sounds/game assets_Sounds_juicy.ogg"
+dest_files=["res://.godot/imported/game assets_Sounds_juicy.ogg-2ebe50a0bd5a6de3d7341be3ffad98f1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

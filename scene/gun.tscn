@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://lxdtgtmbr3h7"]
+
+[ext_resource type="Texture2D" uid="uid://bkupa5fvec2m7" path="res://game assets/cannon_base.png" id="1_h5mb1"]
+[ext_resource type="Texture2D" uid="uid://q8f4a7m0twwf" path="res://game assets/cannon_head.png" id="2_2ovx3"]
+[ext_resource type="Script" uid="uid://h24yx2r84hxy" path="res://script/gun.gd" id="2_nqd2g"]
+[ext_resource type="AudioStream" uid="uid://crv8lhnqruyhj" path="res://game assets/sounds/game assets_Sounds_shot_1_sfx.wav" id="4_nqd2g"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g7b7a"]
+radius = 28.0
+height = 98.0
+
+[node name="gun" type="Node2D" unique_id=400117021]
+position = Vector2(535, 245)
+metadata/_edit_vertical_guides_ = [-720.0]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=836309115]
+texture = ExtResource("1_h5mb1")
+
+[node name="gun" type="CharacterBody2D" parent="." unique_id=249228857]
+script = ExtResource("2_nqd2g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="gun" unique_id=451341741]
+y_sort_enabled = true
+position = Vector2(-9, 52)
+rotation = 1.5568337
+shape = SubResource("CapsuleShape2D_g7b7a")
+
+[node name="Sprite2D" type="Sprite2D" parent="gun" unique_id=71147103]
+position = Vector2(-7, 13)
+texture = ExtResource("2_2ovx3")
+
+[node name="gun_tip" type="Node2D" parent="gun" unique_id=1622177977]
+position = Vector2(46, 15)
+
+[node name="shots_sfx" type="AudioStreamPlayer" parent="gun" unique_id=268077935]
+stream = ExtResource("4_nqd2g")
+volume_db = 4.84

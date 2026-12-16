@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cfp5lqnwihd2f"]
+
+[ext_resource type="Script" uid="uid://delkrb3xwwbo1" path="res://script/enemy_sponer.gd" id="1_clg1p"]
+
+[node name="enemy_sponer" type="Node2D" unique_id=181725540]
+script = ExtResource("1_clg1p")
+
+[node name="Timer" type="Timer" parent="." unique_id=123356156]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

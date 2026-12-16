@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://b4ytyusyhcs45"]
+
+[ext_resource type="Script" uid="uid://b7bbdar56cprx" path="res://script/menu.gd" id="1_15se8"]
+[ext_resource type="FontFile" uid="uid://clcwt5cry5xeb" path="res://game assets/PlaymegamesReguler-2OOee.ttf" id="1_bo06a"]
+[ext_resource type="Texture2D" uid="uid://c2dry4k1w801u" path="res://game assets/big_.png" id="2_15se8"]
+[ext_resource type="Texture2D" uid="uid://djfh18drb6ysq" path="res://game assets/big_pressed.png" id="3_xs5te"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6qx4q"]
+line_spacing = 2.648
+font = ExtResource("1_bo06a")
+font_size = 98
+
+[sub_resource type="LabelSettings" id="LabelSettings_g7b7a"]
+line_spacing = 3.035
+font = ExtResource("1_bo06a")
+font_size = 63
+
+[node name="Control" type="Control" unique_id=1298028779]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_15se8")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=266661926]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.014
+offset_bottom = -0.072021484
+color = Color(0.16584688, 0.1383745, 0.12812302, 1)
+
+[node name="Label" type="Label" parent="." unique_id=169606248]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.386
+anchor_top = 0.171
+anchor_right = 0.614
+anchor_bottom = 0.21100001
+offset_left = -168.672
+offset_top = -25.807999
+offset_right = 233.672
+offset_bottom = 31.271988
+text = "Gun and Zombies"
+label_settings = SubResource("LabelSettings_6qx4q")
+horizontal_alignment = 1
+
+[node name="play" type="TextureButton" parent="." unique_id=520021672]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.42800003
+anchor_top = 0.33
+anchor_right = 0.62
+anchor_bottom = 0.45800003
+offset_left = -8.05603
+offset_top = -28.840012
+offset_right = 22.76001
+offset_bottom = 4.215973
+texture_normal = ExtResource("2_15se8")
+texture_pressed = ExtResource("3_xs5te")
+
+[node name="Label" type="Label" parent="play" unique_id=584497644]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.9760001
+anchor_bottom = 0.88900006
+offset_left = -28.0
+offset_top = 4.0
+offset_right = -27.952011
+offset_bottom = 2.8759918
+text = "play"
+label_settings = SubResource("LabelSettings_g7b7a")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="options" type="TextureButton" parent="." unique_id=1658714015]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.42800003
+anchor_top = 0.33
+anchor_right = 0.62
+anchor_bottom = 0.45800003
+offset_left = -11.05603
+offset_top = 117.15999
+offset_right = 19.76001
+offset_bottom = 150.21597
+texture_normal = ExtResource("2_15se8")
+texture_pressed = ExtResource("3_xs5te")
+
+[node name="Label" type="Label" parent="options" unique_id=808213261]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.9760001
+anchor_bottom = 0.87900007
+offset_left = -25.0
+offset_top = 28.0
+offset_right = -24.952011
+offset_bottom = 28.035995
+text = "options"
+label_settings = SubResource("LabelSettings_g7b7a")
+horizontal_alignment = 1
+
+[node name="exit" type="TextureButton" parent="." unique_id=140667566]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.42800003
+anchor_top = 0.33
+anchor_right = 0.62
+anchor_bottom = 0.45800003
+offset_left = -1.0560303
+offset_top = 283.15997
+offset_right = 29.76001
+offset_bottom = 316.21597
+texture_normal = ExtResource("2_15se8")
+texture_pressed = ExtResource("3_xs5te")
+
+[node name="Label" type="Label" parent="exit" unique_id=1463805673]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.9760001
+anchor_bottom = 0.87900007
+offset_left = -37.0
+offset_top = 25.0
+offset_right = -36.95201
+offset_bottom = 25.035995
+text = "exit"
+label_settings = SubResource("LabelSettings_g7b7a")
+horizontal_alignment = 1
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]

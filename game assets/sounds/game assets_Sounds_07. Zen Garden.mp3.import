@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://daykr14ch513q"
+path="res://.godot/imported/game assets_Sounds_07. Zen Garden.mp3-207e79fe1d6972baaa2537ca84ae7c3c.mp3str"
+
+[deps]
+
+source_file="res://game assets/sounds/game assets_Sounds_07. Zen Garden.mp3"
+dest_files=["res://.godot/imported/game assets_Sounds_07. Zen Garden.mp3-207e79fe1d6972baaa2537ca84ae7c3c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
